@@ -1,0 +1,10 @@
+[project]
+name = "doctodocx"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "pyinstaller>=6.16.0",
+    "python-docx>=1.2.0",
+    "pywin32>=311",
+]
